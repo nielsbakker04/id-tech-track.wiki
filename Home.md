@@ -4,13 +4,12 @@
 ### Information Design Tech Track
 
 #### Documentatie
-> In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes toelicht, alternatieven bespreek en mijn voortgang tijdens de ontwikkeling van mijn applicatie beschrijf.
-
+> In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes verdedig, alternatieven bespreek en mijn voortgang en uitdagingen tijdens de ontwikkeling van mijn applicatie uitgebreid beschrijf.
 
 #### Opdrachtsomschrijving
 In de Tech Track leer je interactieve en aantrekkelijke datavisualisaties te maken met behulp van JavaScript (ES6) <br>
 en tools zoals D3.js en Svelte. Je hebt de vrijheid om een eigen dataset te kiezen en te onderzoeken. De focus ligt <br>
 op zelfstandig werken en het toepassen van best practices in visualisatie en code-architectuur.
 
-#### Documentatie 
+
 
