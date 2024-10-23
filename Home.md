@@ -4,8 +4,7 @@
 ### Information Design Tech Track
 
 #### Documentatie
-> In deze wiki vind je een uitgebreide documentatie van mijn technisch onderzoek binnen de Tech Track. Ik bespreek de keuzes die ik heb gemaakt tijdens het ontwikkelen van mijn applicatie, verdedig deze beslissingen en licht mogelijke alternatieven toe. Daarnaast documenteer ik mijn voortgang en de uitdagingen die ik onderweg tegenkwam, zodat het hele proces van begin tot eind inzichtelijk is.
-
+> In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes toelicht, alternatieven bespreek en mijn voortgang tijdens de ontwikkeling van mijn applicatie beschrijf.
 
 
 #### Opdrachtsomschrijving
