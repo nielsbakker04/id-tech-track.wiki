@@ -16,8 +16,8 @@ op zelfstandig werken en het toepassen van best practices in visualisatie en cod
 
 SVG (Scalable Vector Graphics) is ontworpen om enkele beperkingen van andere afbeeldingsformaten zoals JPEG en PNG op te lossen. Het belangrijkste probleem dat het oplost, is dat rasterafbeeldingen (waarbij de informatie wordt opgeslagen in een grid met gekleurde vakjes) niet geschaald kunnen worden zonder kwaliteitsverlies.  SVG’s zijn resolutie-onafhankelijk omdat ze gebaseerd zijn op vectoren, wat betekent dat ze zonder pixelvorming kunnen worden vergroot of verkleind. Daarnaast zijn SVG’s geschreven in XML, wat betekent dat ze eenvoudig te stylen of bewerken zijn met CSS en JavaScript, waardoor ze ideaal zijn voor het web en animaties.
 
-svɢ: sᴄᴀʟᴀʙʟᴇ vᴇᴄᴛᴏʀ ɢʀᴀᴘʜɪᴄs | ᴍᴅɴ. (2024, 7 ᴀᴜɢᴜsᴛᴜs). ᴍᴅɴ ᴡᴇʙ ᴅᴏᴄs. <br>
-[ʜᴛᴛᴘs://ᴅᴇvᴇʟᴏᴘᴇʀ.ᴍᴏᴢɪʟʟᴀ.ᴏʀɢ/ᴇɴ-ᴜs/ᴅᴏᴄs/ᴡᴇʙ/svɢ](ʜᴛᴛᴘs://ᴅᴇvᴇʟᴏᴘᴇʀ.ᴍᴏᴢɪʟʟᴀ.ᴏʀɢ/ᴇɴ-ᴜs/ᴅᴏᴄs/ᴡᴇʙ/svɢ)
+[Bron 1](ʜᴛᴛᴘs://ᴅᴇvᴇʟᴏᴘᴇʀ.ᴍᴏᴢɪʟʟᴀ.ᴏʀɢ/ᴇɴ-ᴜs/ᴅᴏᴄs/ᴡᴇʙ/svɢ](ʜᴛᴛᴘs://ᴅᴇvᴇʟᴏᴘᴇʀ.ᴍᴏᴢɪʟʟᴀ.ᴏʀɢ/ᴇɴ-ᴜs/ᴅᴏᴄs/ᴡᴇʙ/svɢ) <br>
+ʜᴛᴛᴘs://ᴅᴇvᴇʟᴏᴘᴇʀ.ᴍᴏᴢɪʟʟᴀ.ᴏʀɢ/ᴇɴ-ᴜs/ᴅᴏᴄs/ᴡᴇʙ/svɢ](ʜᴛᴛᴘs://ᴅᴇvᴇʟᴏᴘᴇʀ.ᴍᴏᴢɪʟʟᴀ.ᴏʀɢ/ᴇɴ-ᴜs/ᴅᴏᴄs/ᴡᴇʙ/svɢ
 
 ᴊᴜvɪʟᴇʀ, ᴊ. (2024, 16 ᴀᴜɢᴜsᴛᴜs). svɢ ғɪʟᴇs: ᴡʜᴀᴛ ᴛʜᴇʏ ᴀʀᴇ, ʜᴏᴡ ᴛᴏ ᴍᴀᴋᴇ ᴏɴᴇ, [...] ʜᴜʙsᴘᴏᴛ. <br>
 ʜᴛᴛᴘs://ʙʟᴏɢ.ʜᴜʙsᴘᴏᴛ.ᴄᴏᴍ/ᴡᴇʙsɪᴛᴇ/ᴡʜᴀᴛ-ɪs-ᴀɴ-svɢ-ғɪʟᴇ
