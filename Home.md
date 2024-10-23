@@ -11,5 +11,9 @@ In de Tech Track leer je interactieve en aantrekkelijke datavisualisaties te mak
 en tools zoals D3.js en Svelte. Je hebt de vrijheid om een eigen dataset te kiezen en te onderzoeken. De focus ligt <br>
 op zelfstandig werken en het toepassen van best practices in visualisatie en code-architectuur.
 
+##### Research question:
+`"Which problem was solved by designing SVG?"`
+
+
 
 
