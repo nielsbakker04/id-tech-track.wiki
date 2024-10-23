@@ -16,8 +16,7 @@ op zelfstandig werken en het toepassen van best practices in visualisatie en cod
 
 SVG (Scalable Vector Graphics) is ontworpen om enkele beperkingen van andere afbeeldingsformaten zoals JPEG en PNG op te lossen. Het belangrijkste probleem dat het oplost, is dat rasterafbeeldingen (waarbij de informatie wordt opgeslagen in een grid met gekleurde vakjes) niet geschaald kunnen worden zonder kwaliteitsverlies.  SVG’s zijn resolutie-onafhankelijk omdat ze gebaseerd zijn op vectoren, wat betekent dat ze zonder pixelvorming kunnen worden vergroot of verkleind. Daarnaast zijn SVG’s geschreven in XML, wat betekent dat ze eenvoudig te stylen of bewerken zijn met CSS en JavaScript, waardoor ze ideaal zijn voor het web en animaties.
 
-[Juviler, J. (2024, 16 augustus). SVG Files: What They Are, How to Make One, [...]. HubSpot. ](https://blog.hubspot.com/website/what-is-an-svg-file)
-
+[Juviler, J. (2024, 16 augustus). SVG Files: What They Are, How to Make One, [...]. HubSpot. ](https://blog.hubspot.com/website/what-is-an-svg-file) <br>
 [SVG: Scalable Vector Graphics | MDN. (2024, 7 augustus). MDN Web Docs. ](https://developer.mozilla.org/en-US/docs/Web/SVG)
 
 
