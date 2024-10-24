@@ -19,5 +19,26 @@ SVG (Scalable Vector Graphics) is ontworpen om enkele beperkingen van andere afb
 [Juviler, J. (2024, 16 augustus). SVG Files: What They Are, How to Make One, [...]. HubSpot. ](https://blog.hubspot.com/website/what-is-an-svg-file) <br>
 [SVG: Scalable Vector Graphics | MDN. (2024, 7 augustus). MDN Web Docs. ](https://developer.mozilla.org/en-US/docs/Web/SVG)
 
+<br>
 
+<img width="50%" alt="Screenshot 2024-10-24 at 22 01 53" src="https://github.com/user-attachments/assets/381e90f0-7094-4198-b302-710f1244aff3">
 
+<br>
+
+#### Intresses en concepten
+
+* Sport / fitness: Strava database? Misschien visualiseren waar de meeste mensen hardlopen of de gemiddelde snelheid? Of iets met fitness? Database van welke oefeningen het vaakst worden uitgevoerd i.c.m een andere variabel zoals bijv. leeftijd.
+* Voetbal: API van een bepaalde league (eredivisie / premier league) en dan inzoomen op specifieke statistiek
+* Films: IMDB database --> tijdlijn van gemiddelde score? Stijgende of dalende lijn? Welke director regiseert de beste films? Of welk land produceert de best beoordeelde films? Of kijken naar triologie van films en of de eerste film daadwerkelijk de beste is
+
+**Onderzoeksvraag:** <br><br>
+`In hoeverre verschilt de beoordeling van vervolgfilms en trilogieën van de oorspronkelijke film in dezelfde filmreeks? Zijn vervolgfilms (zoals deel twee of drie) in termen van score (IMDB, Metacritic & Rotten Tomaties) beter, slechter, of vergelijkbaar met de eerste film?`
+
+#### Database
+
+Ik heb al snel begrepen dat IMDB zelf geen publieke database heeft en dus ben ik op zoek gegaan naar een vergelijkbare database / API, die voldoet aan de vereisten: De database:
+* is dynamisch
+* is groot (min. 10.000 punten)
+* heeft quary of parameter opties 
+
+Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan beantwoorden. 
