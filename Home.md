@@ -27,7 +27,7 @@ SVG (Scalable Vector Graphics) is ontworpen om enkele beperkingen van andere afb
 
 #### Intresses en concepten
 
-* Sport / fitness: Strava database? Misschien visualiseren waar de meeste mensen hardlopen of de gemiddelde snelheid? Of iets met fitness? Database van welke oefeningen het vaakst worden uitgevoerd i.c.m een andere variabel zoals bijv. leeftijd.
+* Sport / fitness: Strava database? Misschien visualiseren waar de meeste mensen hardlopen of de gemiddelde snelheid? Of iets met fitness? Database van welke oefeningen het vaakst worden uitgevoerd + andere variabel zoals bijv. leeftijd.
 * Voetbal: API van een bepaalde league (eredivisie / premier league) en dan inzoomen op specifieke statistiek
 * Films: IMDB database --> tijdlijn van gemiddelde score? Stijgende of dalende lijn? Welke director regiseert de beste films? Of welk land produceert de best beoordeelde films? Of kijken naar triologie van films en of de eerste film daadwerkelijk de beste is
 
