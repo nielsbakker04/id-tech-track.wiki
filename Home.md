@@ -41,4 +41,9 @@ Ik heb al snel begrepen dat IMDB zelf geen publieke database heeft en dus ben ik
 * is groot (min. 10.000 punten)
 * heeft quary of parameter opties 
 
-Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan beantwoorden. 
+Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan beantwoorden, en dus ben ik op zoek gegaan naar een database met minstens de volgende variabelen: <br>
+1. Titel [naam van de film]
+2. Score [rating IMDB en/of Metacritic en/of Rotten Tomatoes]
+3. Jaar van uitbrengen
+4. Filmposter [afbeelding]
+5. Regisseur [voor extra info over film]
