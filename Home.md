@@ -46,7 +46,8 @@ Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan
 2. Score [rating IMDB en/of Metacritic en/of Rotten Tomatoes]
 3. Jaar van uitbrengen
 4. Filmposter [afbeelding]
-5. Regisseur [voor extra info over film]
+5. + Regisseur [voor extra info over film]
+6. + Genre [voor extra info over film]
 
 **DATABASE:** `https://www.omdbapi.com/ `
 <br>
