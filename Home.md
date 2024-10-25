@@ -47,3 +47,14 @@ Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan
 3. Jaar van uitbrengen
 4. Filmposter [afbeelding]
 5. Regisseur [voor extra info over film]
+
+**DATABASE:** `https://www.omdbapi.com/ `
+<br>
+> Voorbeeld:
+
+<img width="1512" alt="Screenshot 2024-10-25 at 09 55 50" src="https://github.com/user-attachments/assets/8a5584c8-d7bc-42b0-b633-aca59658c90c">
+
+
+
+
+#### Workflow
