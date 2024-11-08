@@ -55,9 +55,9 @@ Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan
 
 <img width="1512" alt="Screenshot 2024-10-25 at 09 55 50" src="https://github.com/user-attachments/assets/8a5584c8-d7bc-42b0-b633-aca59658c90c">
 
+
+#### Workflow
 <img width="979" alt="Screenshot 2024-11-08 at 11 51 13" src="https://github.com/user-attachments/assets/38decf3e-51e8-48c9-8367-b10870de4be8">
 
 
 
-
-#### Workflow
