@@ -21,7 +21,7 @@ SVG (Scalable Vector Graphics) is ontworpen om enkele beperkingen van andere afb
 
 <br>
 
-<img width="50%" alt="Screenshot 2024-10-24 at 22 01 53" src="https://github.com/user-attachments/assets/381e90f0-7094-4198-b302-710f1244aff3">
+<img width="850" alt="Screenshot 2024-10-24 at 22 01 53" src="https://github.com/user-attachments/assets/381e90f0-7094-4198-b302-710f1244aff3">
 
 <br>
 
@@ -58,6 +58,38 @@ Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan
 
 #### Workflow
 <img width="979" alt="Screenshot 2024-11-08 at 11 51 13" src="https://github.com/user-attachments/assets/38decf3e-51e8-48c9-8367-b10870de4be8">
+
+<img width="850" alt="Screenshot 2024-11-11 at 13 11 45" src="https://github.com/user-attachments/assets/f359478c-8986-44ff-a700-44e8c9c043dc">
+
+### Selection, Joins & Accessor
+`const costEffectiveRides = rides.filter(r => r.passengers > 4)`
+
+> Maak voor iedere rendabele rit (=cost-effective ride) een alinea aan, waarin je laat zien: de week, de dag van de week en het aantal passagiers.
+
+<img width="1045" alt="Screenshot 2024-11-11 at 13 21 20" src="https://github.com/user-attachments/assets/24d50c1e-014b-44ca-8770-612e18328147">
+
+<img width="1045" alt="Screenshot 2024-11-11 at 13 21 59" src="https://github.com/user-attachments/assets/07475906-bea0-44c1-8cac-b0a9d6db5402"><br>
+<br>
+
+> Maak voor iedere rendabele rit een auto aan. Ik heb deze parameters genomen: iedere auto schuift 100px naar rechts ten opzichte van de vorige.
+<img width="1045" alt="Screenshot 2024-11-11 at 13 25 15" src="https://github.com/user-attachments/assets/c1792fff-0d1b-43fe-8fce-cdb587fd78ce">
+<img width="1045" alt="Screenshot 2024-11-11 at 13 31 36" src="https://github.com/user-attachments/assets/5277d080-6508-4314-8ee3-21fbf6e9427a"><br>
+<br>
+
+### Scales, Domain & Range
+
+> Maak voor iedere rendabele rit een cirkel aan, waarvan de straal evenredig is aan het aantal passagiers. Ik heb deze parameters genomen: iedere cirkel schuift 100px naar rechts ten opzichte van de vorige, de straal is gelijk aan het aantal passagiers / 4
+<img width="1045" alt="Screenshot 2024-11-11 at 13 34 08" src="https://github.com/user-attachments/assets/76b16f69-6e3f-42bd-8295-0c1d660c4360">
+<img width="1045" alt="Screenshot 2024-11-11 at 13 34 27" src="https://github.com/user-attachments/assets/b74c31a7-8819-4396-b226-2cbaeb4203e0"><br>
+<br>
+
+### Filteren, Events & Transitions
+
+<img width="1038" alt="Screenshot 2024-11-11 at 13 55 48" src="https://github.com/user-attachments/assets/c9c585c7-3f6f-4638-ad5e-48987503b57f">
+
+https://github.com/user-attachments/assets/881429ec-c556-4ad0-9c9f-277cd017169b
+
+
 
 
 
