@@ -90,6 +90,13 @@ Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan
 https://github.com/user-attachments/assets/881429ec-c556-4ad0-9c9f-277cd017169b
 
 
+<img width="882" alt="Screenshot 2024-11-19 at 15 01 11" src="https://github.com/user-attachments/assets/259e4df5-534b-47f1-8be8-dd0b08a2874d">
+
+Hieronder zie je de functie die ik heb opgesteld om data te fetchen van de API. 
+
+<img width="1169" alt="Screenshot 2024-11-19 at 15 04 01" src="https://github.com/user-attachments/assets/249f735c-7dfb-43f4-acf9-0a677dce758e">
+
+
 
 
 
