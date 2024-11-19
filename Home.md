@@ -89,10 +89,20 @@ Verder heb ik natuurlijk passende data nodig waarmee ik mijn onderzoeksvraag kan
 
 https://github.com/user-attachments/assets/881429ec-c556-4ad0-9c9f-277cd017169b
 
-
+<br>
 <img width="882" alt="Screenshot 2024-11-19 at 15 01 11" src="https://github.com/user-attachments/assets/259e4df5-534b-47f1-8be8-dd0b08a2874d">
+<br>
 
-Hieronder zie je de functie die ik heb opgesteld om data te fetchen van de API. 
+### Data-fetchen
+
+Hieronder zie je de functie die ik heb opgesteld om data te fetchen van de API. Dit was nog wat ingewikkeld aangezien je bij de API request verplicht of een zoekterm of een IMDB-id mee moest geven. Vandaar heb ik zelf een array aangemaakt met titels van trilogiën die ik wil opzoeken. Deze worden vervolgens opgevraagd: <br>
+
+`const response = await fetch(http://www.omdbapi.com/?s=${encodeURIComponent(trilogy)}&apikey=adaa9093);` <br>
+
+Vervolgens gebruik ik de IMDB-id van elke film uit de response om een 2e fetch te doen voor het volledige film object: <br>
+`const detailsResponse = await fetch(http://www.omdbapi.com/?i=${movie.imdbID}&apikey=adaa9093);`
+
+Ik sla alleen de data die ik wil gebruiken op in de constante MovieData. Daarna sorteer ik de films op jaar zodat de films op chronologische volgorde in de array staan.
 
 <img width="1169" alt="Screenshot 2024-11-19 at 15 04 01" src="https://github.com/user-attachments/assets/249f735c-7dfb-43f4-acf9-0a677dce758e">
 
