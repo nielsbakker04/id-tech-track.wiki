@@ -107,6 +107,27 @@ Ik sla alleen de data die ik wil gebruiken op in de constante MovieData. Daarna 
 <img width="1169" alt="Screenshot 2024-11-19 at 15 04 01" src="https://github.com/user-attachments/assets/249f735c-7dfb-43f4-acf9-0a677dce758e">
 
 
+***
+
+### Scales & axes
+
+De eerste stap bij het maken van de grafiek was het instellen van de scales en assen. De x scale gaat van 1 naar het hoogste aantal films binnen 1 v/d trilogiën (maxNumberMovies). De y scale maak ik van van 0-100 (IMDB-rating)
+
+<img width="979" alt="Screenshot 2024-11-19 at 15 51 50" src="https://github.com/user-attachments/assets/3aeae5a3-082a-4209-83c2-858d75a178a0"> <br> <br>
+
+Om de Parallel Coordinates Plot aan te maken moet ik verticale lijnen op de x as aanmaken voor elke film. Om ze juist te positioneren gebruik ik de scales die ik net heb geformuleerd.
+>  Inspo: https://d3-graph-gallery.com/graph/parallel_basic.html
+
+<img width="818" alt="Screenshot 2024-11-19 at 15 58 47" src="https://github.com/user-attachments/assets/46d5eba9-e9df-417f-89c2-cf325e5f8fae"> <br> <br>
+Voor de x- en y-as maak ik een 'g' aan en positioneer ik ze met behulp van de scales en margins. Op de y-as hoef ik alle ticks te zien in stapjes van 10. Alleen 0, 50 en 100 is genoeg, dus heb ik de ticks ingesteld op 3. <br>
+
+<img width="1000" alt="Screenshot 2024-11-19 at 16 02 41" src="https://github.com/user-attachments/assets/b8c52afa-f121-4b88-89cd-f530680ac934"> <br> <br>
+
+Om te verduidelijken waar de assen voor staan, voeg ik nog labels toe: <br>
+
+<img width="1053" alt="Screenshot 2024-11-19 at 16 12 04" src="https://github.com/user-attachments/assets/10394007-3f4e-444c-9ac3-353748d5b0cb"> 
+
+***
 
 
 
