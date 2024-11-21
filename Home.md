@@ -126,8 +126,21 @@ Voor de x- en y-as maak ik een 'g' aan en positioneer ik ze met behulp van de sc
 Om te verduidelijken waar de assen voor staan, voeg ik nog labels toe: <br>
 
 <img width="1053" alt="Screenshot 2024-11-19 at 16 12 04" src="https://github.com/user-attachments/assets/10394007-3f4e-444c-9ac3-353748d5b0cb"> 
+<br>
+
+<img width="1493" alt="Screenshot 2024-11-21 at 11 57 32" src="https://github.com/user-attachments/assets/c4953bc9-8a2f-4778-ba54-76893561aea3">
 
 ***
 
+### Lijnen aanmaken
+<br>
+Voor het aanmaken van de lijnen gebruik ik nu een forEach, waarmee ik voor elke trilogie een "path" aanmaak en deze vervolgens koppel aan de data. Met behulp van de d3.line methode wordt de data omgezet naar x en y punten waartussen een lijn wordt getekend.
+<br>
+> Voor gebruik van deze d3 methode heb ik https://d3js.org/d3-shape/line deze documentatie gelezen. 
+<br>
+<br>
+
+![Screenshot 2024-11-21 at 12 08 21](https://github.com/user-attachments/assets/d77d5cb9-6bd3-40c6-94bf-d7aa689825fb)
+<img width="1484" alt="Screenshot 2024-11-21 at 12 03 12" src="https://github.com/user-attachments/assets/5c88a677-722f-45fe-b960-55b306c1ae80">
 
 
