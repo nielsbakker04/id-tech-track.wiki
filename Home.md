@@ -135,12 +135,29 @@ Om te verduidelijken waar de assen voor staan, voeg ik nog labels toe: <br>
 ### Lijnen aanmaken
 <br>
 Voor het aanmaken van de lijnen gebruik ik nu een forEach, waarmee ik voor elke trilogie een "path" aanmaak en deze vervolgens koppel aan de data. Met behulp van de d3.line methode wordt de data omgezet naar x en y punten waartussen een lijn wordt getekend.
-<br>
+<br><br>
+
 > Voor gebruik van deze d3 methode heb ik https://d3js.org/d3-shape/line deze documentatie gelezen. 
-<br>
+
 <br>
 
 ![Screenshot 2024-11-21 at 12 08 21](https://github.com/user-attachments/assets/d77d5cb9-6bd3-40c6-94bf-d7aa689825fb)
 <img width="1484" alt="Screenshot 2024-11-21 at 12 03 12" src="https://github.com/user-attachments/assets/5c88a677-722f-45fe-b960-55b306c1ae80">
+
+***
+
+### Tooltip en hover lijn
+<br>
+Momenteel wordt er een lijn aangemaakt voor elke trilogie maar er is nog geen manier om te weten welke lijn bij welke trilogie hoort. Om dat op te lossen wil ik een toeltip toevoegen zodra je hovert over een lijn. Zodra er meer lijnen worden aangemaakt in de grafiek wordt het soms ook lastig om ze precies te onderscheiden van elkaar omdat ze door elkaar heen lopen. Om ervoor te zorgen dat je de lijnen apart van elkaar kunt bekijken wil ik een hover effect toevoegen aan een lijn die het volgende doet: de andere lijnen minder zichtbaar maken en de hover-lijn juist highlighten met een opvallende kleur en dikkere stroke. Tijdens een les hebben we geoefend met tooltip, events en mouse-over. Deze kennis en het voorbeeld heb ik gebruikt om dit op te zetten voor mijn eigen project. <br><br>
+
+Wat ik precies die is dat ik alle lijnen aanspreek maar ook het specifieke lijn waarover je hovert. Deze stijl ik apart van elkaar om ze te onderscheiden. Om de lijn aan te spreken waarover je hovert is er een handig element "this". Echter werkte "this" niet zodra ik de mouseover functie omschreef naar arrow function (ES6). Dit vond ik intressant en hierover zal ik dus ook mijn onderzoek vragen. De tooltip maak ik zichtbaar en geef ik de titel van de trilogie mee. <br>
+
+> bron: https://medium.com/@mila_frerichs/how-to-create-a-simple-tooltip-in-d3-js-45040afada07
+
+<img width="896" alt="Screenshot 2024-11-25 at 14 20 25" src="https://github.com/user-attachments/assets/7efd1ff8-b841-4c90-a223-8cbd1543b164">
+<img width="1475" alt="Screenshot 2024-11-25 at 14 21 54" src="https://github.com/user-attachments/assets/df345893-ddb6-4dfa-b0e7-54d08acfb30a">
+
+
+
 
 
