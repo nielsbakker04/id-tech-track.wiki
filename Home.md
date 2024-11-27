@@ -157,6 +157,112 @@ Wat ik precies die is dat ik alle lijnen aanspreek maar ook het specifieke lijn 
 <img width="896" alt="Screenshot 2024-11-25 at 14 20 25" src="https://github.com/user-attachments/assets/7efd1ff8-b841-4c90-a223-8cbd1543b164">
 <img width="1475" alt="Screenshot 2024-11-25 at 14 21 54" src="https://github.com/user-attachments/assets/df345893-ddb6-4dfa-b0e7-54d08acfb30a">
 
+***
+
+### Poster lijst
+<br>
+Naast de lijnen wil ik ook een andere manier om de selectie aan trilogieën weer te geven. Eerst dacht ik gewoon aan een dropdown maar dat is misschien wat eenvoudig. Nu lijkt het me leuk om een poster van alle trilogieën naast elkaar te zetten. Deze data heb ik al opgeslagen in de movieData. Voor elke trilogie pak ik de poster van de eerste film en zet ik ze naast elkaar: <br>
+
+![Screenshot 2024-11-27 at 11 37 41](https://github.com/user-attachments/assets/f7fd873d-e50c-4d28-ad95-5664469ee461)
+![Screenshot 2024-11-27 at 11 37 57](https://github.com/user-attachments/assets/70978de3-6536-4ae7-999a-2c0228542f4d)
+
+
+<br>
+
+#### Poster hover effect
+
+De posters zijn natuurlijk niet alleen om aan te geven over welke trilogieën het gaat maar ik wil deze ook koppelen aan de grafiek, zodat wanneer je hovert over een filmreeks dat de bijpassende lijn in de grafiek oplicht. Eigenlijk op dezelfde manier als je over de lijn zou hoveren. Om dat te realiseren moeten de elementen dus aan elkaar verbonden zijn, er daarvoor had ik gevonden dat als ik ze dezelfde class geef, ik ze gemakkelijk zou kunnen aanspreken. Dat probeerde ik zo: <br>
+`.attr("class", img-${series})` <br>
+
+<br>
+Dit leek te gaan werken, maar toch kreeg ik een error: invalid classname. Eerst begreep ik niet helemaal waarop maar al snel was de oorzaak duidelijk: bijna alle namen bevatte spaties of leestekens die ervoor zorgte dat het geen geldige CSS class werd. Om dit probleem te omzeilen ben ik opzoek gegaan op het internet naar manieren om een string om te zetten naar een geldige classnaam en gelukkig zijn er mensen voor mij geweest met hetzelfde probleem. Het resultaat is een functie die alle spaties, streepjes en leestekens verwijdert, om zo met een geldige class naam te eindigen: <br>
+<br> 
+
+![Screenshot 2024-11-27 at 11 43 27](https://github.com/user-attachments/assets/4605226f-40e5-4625-b207-f448bd860966)
+
+> bron: https://gist.github.com/dbowling/2589645 <br>
+> bron: https://stackoverflow.com/questions/7627000/javascript-convert-string-to-safe-class-name-for-css 
+
+<br>
+
+Nu kon ik dus aan de slag met de animatie. Als ik over de foto hover maak ik de andere foto's een lagere opacity, plaats ik de tooltip bij de cursor en laat in de bijpassende lijn opkleuren. Hiervoor gebruikte ik mouseover, mouseon en mouseout: <br>
+
+![Screenshot 2024-11-27 at 11 46 00](https://github.com/user-attachments/assets/2b50867e-767c-4f23-bd11-1abb7d3382ef)
+
+![Screenshot 2024-11-27 at 11 52 03](https://github.com/user-attachments/assets/a9d5772c-d46d-48e9-9a7f-62ff4365f1b8)
+
+
+***
+
+### User Tests Feedback
+
+> Ik heb feedback ontvangen van Joni & Tristan <br>
+
+Belangrijkste opmerkingen:
+* Misschien de filmposter highlighten bij hoveren op de bijpassende lijn
+* Je zou filter-opties kunnen toevoegen (bijv. op genre)
+* De code is duidelijk geschreven en goed te begrijpen. 
+* De tooltip en afbeeldingen vallen buiten beeld aan de rechterkant. <br>
+
+<img width="713" alt="Screenshot 2024-11-27 at 12 00 07" src="https://github.com/user-attachments/assets/bc254e4f-8c0a-4681-ad20-738e3eddcf58"> <br>
+
+De meeste feedback kon ik snel verwerken. Ik heb de posters minder groot gemaakt zodat ze niet meer worden afgesneden aan de rechterkant van het scherm en ik heb de hover animatie van een filmposter ook toegepast op de lijnen. Als je nu over een lijn hovert zie je dus ook welke filmposter erbij hoort.
+
+***
+
+### Filter functionaliteit
+<br>
+Aan de hand van de feedback van Joni en omdat ik het zelf ook een leuke toevoeging vond, ben ik begonnen aan het toevoegen van filter opties waarmee je de trilogie lijst kunt filteren op genre om zo per genre de filmscores te kunnen bekijken en evt verschillende waar te nemen. Dit onderwerp hebben we tijdens een les besproken en de aanpak van het voorbeeld heb ik dan ook als basis gebruikt. <br>
+<br>
+Zoals in de oefening van de les heb ik een filter functie aangemaakt die de trilogie lijst filter op basis van de meegegeven genre. Verder heb ik een updateChart functie die de grafiek opnieuw rendert met de nieuwe, gefilterde, data. <br>
+
+![Screenshot 2024-11-27 at 12 16 45](https://github.com/user-attachments/assets/f0000f46-8067-4bba-ad60-fc22b21ab015)
+
+<br>
+Om deze functies te starten heb ik verschillende knoppen aangemaakt voor de genres. Aan deze knoppen zit een eventListener gekoppeld die de updateChart functie aanroept en de specieke genre meegeeft als variabel. Op de manier wordt de lijst gefilter met de genre waar je op klikt.
+<br>
+
+![Screenshot 2024-11-27 at 12 20 12](https://github.com/user-attachments/assets/acf06903-d285-49f8-80e8-25654e5758f1)
+![Screenshot 2024-11-27 at 12 37 26](https://github.com/user-attachments/assets/3bd61e81-5361-4266-bac4-075581d7e40a)
+
+***
+
+### UI & Storytelling
+<br>
+<br>
+Om duidelijker te maken waar de visualisatie over gaat en hoe je hem moet gebruiken heb ik wat UI-elementen toegevoegd, zoals een duidelijke titel, introductie, tussenkopjes en tooltips. Ik heb ook stappen toegevoegd om de flow te verduidelijken en de storytelling te verduidelijken: 1. je leest eerste de introductie
+2. dan kies je een filter of bekijk je voor alle
+3. dan kun je de grafiek ontdekken met alle animaties die daarbij horen
+
+<br>
+
+![Screenshot 2024-11-27 at 12 54 33](https://github.com/user-attachments/assets/aa0cf84d-f136-4442-a908-e12cc29cc6ee)
+
+***
+
+### Tutorial
+<br>
+Om de zojuist genoemde stappen nog duidelijker over te brengen naar de gebruiker wil ik een soort tutorial / tooltip maken die bij het laden van de pagina instructies geeft over de datavisualisatie. Hiervoor wil ik een overlay creëren die in de elementen in volgorde highlight en eventuele informatie erbij geeft. <br>
+<br>
+De instructie bestaat uit verschillende stappen en voor elke van deze stappen heeft het scherm een bepaalde positie en tekst nodig. In HTML maak ik voor elke stap een stukje tekst aan en een div die voor elke stap correct wordt gepositioneerd: 
+<br>
+
+![Screenshot 2024-11-27 at 13 06 33](https://github.com/user-attachments/assets/e0ec203c-49cc-43a8-8a3e-63e9e41d5e88)
+
+<br>
+
+In Javascript heb ik de posities gedefinieerd en verzameld in een array. Verder heb ik een eenvoudige functie opgesteld die zorgt dat je met behulp van een button naar de volgende stap kunt gaan. Ook kijk de functie of je bij de laatste stap bent, dan stopt de tutorial. <br>
+
+![Screenshot 2024-11-27 at 13 10 05](https://github.com/user-attachments/assets/ff1c2d65-f672-46a3-bf20-0cad973ad405)
+
+
+<br>
+
+Dat ziet er dan zo uit:
+
+![Screenshot 2024-11-27 at 13 09 08](https://github.com/user-attachments/assets/3c944139-6103-4d08-b234-70fbe16de668)
+
+
 
 
 
