@@ -262,8 +262,14 @@ Dat ziet er dan zo uit:
 
 ![Screenshot 2024-11-27 at 13 09 08](https://github.com/user-attachments/assets/3c944139-6103-4d08-b234-70fbe16de668)
 
+***
 
+### Refactoren
+<br>
+Het is nu de laatste week van het vak; donderdag is de deadline. Ik ben erg tevreden hoe de visualisatie zich heeft ontwikkelt en ik denk ook dat hij goed is zoals hij nu is. Ik ga dus geen functionaliteiten meer toevoegen maar deze laatste dagen gebruik ik om de code op te schonen, te verduidelijken en wellicht te versimpelen. Verder kijk ik naar mijn naamgeving en check ik of alles volgens ES6 is geschreven. 
+<br>
 
-
+![Screenshot 2024-11-27 at 20 03 29](https://github.com/user-attachments/assets/c5c2bc7b-a883-4dba-9c69-ab8330bcc833)
+![Screenshot 2024-11-27 at 20 03 41](https://github.com/user-attachments/assets/9477f65c-ba12-4e19-af1e-6164419dea30)
 
 
